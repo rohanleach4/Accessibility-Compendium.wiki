@@ -25,10 +25,11 @@ Interrupt the user and announce asap and override everything else
 ```
 #### Input/Text fields
 ```html
-Required input field
+<b>Required input field:</b>
 <input type="text" name="name" id="name" aria-required="true">
 
-The above example with more embellishment with _role_, _aria-labelledby_ and _aria-describedby_ added:
+<b>The above example with more embellishment with _role_, _aria-labelledby_ 
+and _aria-describedby_ added:</b>
 <div class="text">
     <label id="nameLabel" 
            for="name">Your Name:

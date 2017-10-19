@@ -1,14 +1,14 @@
 ## Designers vs. Creatives
 
-> ### Designers are more aligned to architects,
-> ### Creatives to artists
+> Designers are more aligned to architects,
+> Creatives to artists
 > #### - Alexa: Queen Bitch
 
 A good design has to be fit for purpose. It has to be fit for all the mediums it is going to be viewed on.
 
 ## Be equitable in your design process
 
-> ### Thousands of high street businesses could effectively be turning away the custom of 1 in 5 people by not attracting disabled people, the Minister for Disabled People Mark Harper said today (27 August 2014)
+> Thousands of high street businesses could effectively be turning away the custom of 1 in 5 people by not attracting disabled people, the Minister for Disabled People Mark Harper said today (27 August 2014)
 > #### https://www.gov.uk/government/news/high-street-could-be-boosted-by-212-billion-purple-pound-by-attracting-disabled-people-and-their-families
 
 Casting aside the billions mentioned, The UK Government has noted that 1 in 5* people can be described as having a disability.

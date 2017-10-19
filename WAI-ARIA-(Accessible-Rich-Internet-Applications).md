@@ -23,3 +23,26 @@ Announce the content as soon as possible
 Interrupt the user and announce asap and override everything else
 <section aria-live="rude">Content Here</section>
 ```
+#### Input/Text fields
+```html
+Required input field
+<input type="text" name="name" id="name" aria-required="true">
+
+The above example with more embellishment with _role_, _aria-labelledby_ and _aria-describedby_ added:
+<div class="text">
+    <label id="nameLabel" 
+           for="name">Your Name:
+    </label>
+    <input type="text" 
+           id="name" 
+           name="name"
+           aria-labelledby="nameLabel"
+           aria-describedby="ariaDescribed"
+           aria-required="true" />
+    <div id="ariaDescribed" 
+         class="tooltip"
+         role="tooltip"
+         aria-hidden="true">Please supply your name
+    </div>
+</div>
+```

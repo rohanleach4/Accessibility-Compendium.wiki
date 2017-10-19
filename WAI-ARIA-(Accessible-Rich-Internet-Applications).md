@@ -1,0 +1,25 @@
+Simply put, Aria is a widely supported, accessibility supplement for browsers. It can be made to be ‘safe’ to allow it to degrade gracefully or encourage users to upgrade.
+This has less of an impact on designers, but developers should commit to implementing it into their codebase from the very start of the project. 
+Initially WAI-ARIA can seem daunting, but like everything else, it becomes easier with time.
+
+_Visit this pages Wiki for examples._
+
+_hints and tips_ <br />
+_The trick is not to repeat yourself. If your markup features a <button> there is no need to add a role=”button”.  Semantics do the job_
+
+## WCAG 2.0 Conformance Levels (A-AA-AAA)
+
+WCAG 2.0 is divided into three conformance levels: A-AA-AAA
+A should be described the absolute minimum, AAA it what you should desire.
+
+Level A should have little impact on the design practice, AAA on the other hand will have.
+The AAA Conformation Level can be described as the stickiest and most awkward of all the elements of accessibility. Consideration have to be made at the design level as colour and style will have a significant impact on obtaining AAA.
+
+### Opinion
+Simply put, AAA is a ruddy nightmare to satisfy. 
+There are very few examples of a successful implementation of it on a commercially, but it isn’t something you shouldn’t aspire to.
+
+> ### Conformance requirement #1 allows non-conforming pages to be included within the scope of conformance as long as they have a "conforming alternate version".
+> #### ref: https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conforming-alt-versions-head
+
+WC3 mention creating alternate versions of the site that meet the criteria and in most instances, this could be the only feasible way to go, to satisfy the requirements of the client, the designer and the poor bewildered developer.

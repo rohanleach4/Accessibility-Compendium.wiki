@@ -46,3 +46,11 @@ The above example with more embellishment:
     </div>
 </div>
 ```
+
+#### alerts
+```html
+Should you require to use an alert-box, it could look like this:
+<div id="leavepage" role="alert" aria-live="assertive">
+	<p>Are you sure you want to leave this page?</p>
+</div>
+```

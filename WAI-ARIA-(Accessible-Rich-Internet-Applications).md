@@ -8,7 +8,7 @@ _hints and tips_ <br />
 _The trick is not to repeat yourself. If your markup features a <button> there is no need to add a role=”button”.  Semantics do the job, however <nav role=”navigation”> is said to pay dividends as it doesn't rely on an abbreviation._
 
 ### Examples
-#### aria-live
+#### Dynamic content
 This is one of the more interesting parts of WAI-ARIA and can be used for updating dynamic content:
 ```html
 Content should not be announced
@@ -47,7 +47,7 @@ The above example with more embellishment:
 </div>
 ```
 
-#### alerts
+#### Alerts
 ```html
 Should you require to use an alert-box, it could look like this:
 <div id="leavepage" role="alert" aria-live="assertive">

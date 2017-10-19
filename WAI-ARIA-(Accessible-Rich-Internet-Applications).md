@@ -28,9 +28,7 @@ Interrupt the user and announce asap and override everything else
 Required input field:
 <input type="text" name="name" id="name" aria-required="true">
 
-The above example with more embellishment with _role_, _aria-labelledby_ 
-and _aria-describedby_ added:
-
+The above example with more embellishment:
 <div class="text">
     <label id="nameLabel" 
            for="name">Your Name:

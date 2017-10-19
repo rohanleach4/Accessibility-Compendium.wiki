@@ -1,5 +1,3 @@
-## WCAG 2.0 Conformance Levels (A-AA-AAA)
-
 WCAG 2.0 is divided into three conformance levels: A-AA-AAA
 A should be described the absolute minimum, AAA it what you should desire.
 

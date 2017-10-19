@@ -1,4 +1,3 @@
-## Designers vs. Creatives
 
 > Designers are more aligned to architects,
 > Creatives to artists

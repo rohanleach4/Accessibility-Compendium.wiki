@@ -25,4 +25,9 @@ There are very few examples of a successful implementation of it on a commercial
 WC3 mention creating alternate versions of the site that meet the criteria and in most instances, this could be the only feasible way to go, to satisfy the requirements of the client, the designer and the poor bewildered developer.
 
 ### Examples
-<section aria-live="assertive">
+```html
+<section aria-live="off">Content Here</section> // content should not be announced
+<section aria-live="polite">Content Here</section> // content should be announced when the user is idle
+<section aria-live="assertive">Content Here</section> // announce the content as soon as possible
+<section aria-live="rude">Content Here</section> // interrupt the user and announce asap
+```

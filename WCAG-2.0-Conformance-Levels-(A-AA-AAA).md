@@ -1,4 +1,5 @@
 WCAG 2.0 is divided into three conformance levels: A-AA-AAA
+
 A should be described the absolute minimum, AAA it what you should desire.
 
 Level A should have little impact on the design practice, AAA on the other hand will have.
@@ -6,7 +7,7 @@ The AAA Conformation Level can be described as the stickiest and most awkward of
 
 ### Opinion
 Simply put, AAA is a ruddy nightmare to satisfy.
-There are very few examples of a successful implementation of it on a commercially, but it isn’t something you shouldn’t aspire to.
+There are very few examples of a successful implementation of it on a commercially, but it is something you should always aspire to.
 
 > Conformance requirement #1 allows non-conforming pages to be included within the scope of conformance as long as they have a "conforming alternate version".
 > #### ref: https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conforming-alt-versions-head

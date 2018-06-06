@@ -5,7 +5,7 @@ Initially WAI-ARIA can seem daunting, but like everything else, it becomes easie
 _Visit this pages Wiki for examples._
 
 _hints and tips_ <br />
-_The trick is not to repeat yourself. If your markup features a <button> there is no need to add a role=”button”.  Semantics do the job, however <nav role=”navigation”> is said to pay dividends as it doesn't rely on an abbreviation._
+_The trick is not to repeat yourself. If your markup features a <button> there is no need to add a role=”button”.  Semantics do the job, however < nav role=”navigation” > is said to pay dividends as it doesn't rely on an abbreviation._
 
 ### Examples
 #### Dynamic content
